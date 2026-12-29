@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1743178205519,
+      "tag": "0000_brief_night_nurse",
+      "breakpoints": true
+    }
+  ]
+}
