@@ -65,3 +65,7 @@ src/
   trpc/         API setup, client and routers
   lib/          Service clients and helpers
 ```
+
+## Credits
+
+Based on the [Full Stack YouTube Clone tutorial](https://www.youtube.com/watch?v=ig26iRcMavQ) by Code With Antonio, with its own additions and changes.
